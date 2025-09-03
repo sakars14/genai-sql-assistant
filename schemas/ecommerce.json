@@ -1,0 +1,10 @@
+{
+  "tables": {
+    "orders": [
+      "order_id",
+      "customer_id",
+      "amount",
+      "created_at"
+    ]
+  }
+}
